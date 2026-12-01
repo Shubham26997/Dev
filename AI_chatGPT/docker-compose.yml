@@ -1,0 +1,5 @@
+services:
+  app:
+    build: ./Unit01/
+    env_file:
+      - ./Unit01/.env
